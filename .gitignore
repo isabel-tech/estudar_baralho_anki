@@ -1,0 +1,19 @@
+# Ignorar ambientes virtuais
+venv/
+env/
+
+# Ignorar arquivos de cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignorar configurações de IDEs
+.vscode/
+.idea/
+
+# Ignorar arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar pacotes instalados via pip
+pip-wheel-metadata/
